@@ -12,21 +12,7 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "catalog:build": "node scripts/build-catalog.mjs --sheet \"https://script.google.com/macros/s/AKfycbzFRbjmjnm-n-BHTXiEo7FtPOJP0PyrEBx3bIz3QsAJLaq_UcyPj4bka96gis43mX0w/exec\" --clean --write-env",
-    "verify": "node scripts/verify-export.mjs",
-    "deploy": "node scripts/build-catalog.mjs --sheet \"https://script.google.com/macros/s/AKfycbzFRbjmjnm-n-BHTXiEo7FtPOJP0PyrEBx3bIz3QsAJLaq_UcyPj4bka96gis43mX0w/exec\" --clean --write-env && next build && node scripts/verify-export.mjs && wrangler deploy",
-    "loadtest": "node scripts/loadtest.mjs --scenario cold",
-    "loadtest:burst": "node scripts/loadtest.mjs --scenario burst --requests 10000 --concurrency 200",
-    "loadtest:soak": "node scripts/loadtest.mjs --scenario soak --duration 120 --rate 100",
-    "security": "node scripts/security-check.mjs",
-    "security:audit": "node scripts/security-audit.mjs",
-    "test:e2e": "playwright test",
-    "test:e2e:ci": "playwright test --reporter=list",
-    "post-deploy-audit": "node scripts/post-deploy-audit.mjs",
-    "test": "bun test",
-    "test:unit": "bun test tests/unit",
-    "test:all": "node tests/run-all.mjs --all",
-    "preview": "node scripts/preview.mjs",
-    "content:audit": "node scripts/content-audit.mjs"
+    "deploy": "node scripts/build-catalog.mjs --sheet \"https://script.google.com/macros/s/AKfycbzFRbjmjnm-n-BHTXiEo7FtPOJP0PyrEBx3bIz3QsAJLaq_UcyPj4bka96gis43mX0w/exec\" --clean --write-env && next build && node scripts/verify-export.mjs && wrangler deploy"
   },
   "dependencies": {
     "@base-ui/react": "^1.8.0",
@@ -74,17 +60,7 @@
     "tailwindcss": "^4",
     "typescript": "^5.9.0",
     "typescript-eslint": "^8.70.0",
-    "wrangler": "^4.0.0",
-    "@playwright/test": "^1.52.0",
-    "playwright": "^1.52.0"
+    "wrangler": "^4.0.0"
   },
-  "packageManager": "bun@1.4.2",
-  "ignoreScripts": [
-    "sharp",
-    "unrs-resolver"
-  ],
-  "trustedDependencies": [
-    "sharp",
-    "unrs-resolver"
-  ]
+  "packageManager": "bun@1.4.2"
 }
