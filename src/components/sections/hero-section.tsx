@@ -37,13 +37,13 @@ export function HeroSection() {
         />
 
         <Container className="relative z-10 flex h-full items-center pb-4">
-          <div className="hero-enter max-w-172.5 py-8 md:py-11">
+          <div className="hero-enter w-full py-8 md:max-w-172.5 md:py-11">
             <span className="hidden min-h-9 items-center gap-2 rounded-full border border-success-500/20 bg-success-50 px-3.5 py-2 text-[0.62rem] font-extrabold tracking-widest text-success-700 shadow-sm backdrop-blur-xl sm:inline-flex sm:text-[0.68rem] dark:bg-success-950/30 dark:text-success-300">
               <ShieldCheck aria-hidden="true" className="size-4 shrink-0" />
               {content.eyebrow} {siteConfig.founded}
             </span>
 
-            <h1 className="leading-1.02 max-w-162.5 font-display text-[clamp(2.7rem,6.5vw,4.85rem)] font-extrabold tracking-[-0.07em] text-nowrap text-ink">
+            <h1 className="leading-1.02 max-w-162.5 font-display text-3xl font-extrabold tracking-[-0.07em] text-nowrap text-ink md:text-[clamp(2.7rem,6.5vw,4.85rem)]">
               {content.title}
               <br />
               <span className="bg-linear-to-r from-primary-700 via-primary-500 to-highlight-600 bg-clip-text px-0.5 text-transparent dark:from-primary-300 dark:via-primary-200 dark:to-highlight-200">

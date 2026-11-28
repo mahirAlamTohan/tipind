@@ -81,7 +81,7 @@ export function CatalogExplorer() {
       ref={sectionRef}
     >
       <Container>
-        <div className="mx-auto mb-8 max-w-2xl text-center sm:mb-9">
+        <div className="mx-auto mt-14 mb-8 max-w-2xl text-center sm:mt-0 sm:mb-9">
           <span className="inline-flex items-center justify-center gap-2 text-[0.68rem] font-extrabold tracking-[0.12em] text-primary-text uppercase">
             <span
               aria-hidden="true"
